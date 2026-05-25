@@ -14,7 +14,14 @@
 
   <!-- NAVIGATION -->
   <nav>
-    <a href="index.html" class="nav-logo">DigitalSwift</a>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo">DigitalSwift</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Открыть меню">
+        <svg class="nav-toggle-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
     <div class="nav-actions">
       <a href="index.html" class="btn-secondary">← Главная</a>
       <a href="https://t.me/mchcore" target="_blank" class="btn-primary" style="padding: 10px 22px; font-size: 0.88rem;">
@@ -23,8 +30,39 @@
     </div>
   </nav>
 
+  <!-- MEGA MENU -->
+  <div class="nav-mega" id="navMega">
+    <div class="nav-mega-inner">
+      <a href="index.html" class="nav-mega-item">
+        <span class="nav-mega-title">Главная</span>
+        <span class="nav-mega-sub">Вернуться на главную</span>
+      </a>
+      <a href="catalog.html" class="nav-mega-item">
+        <span class="nav-mega-title">Каталог</span>
+        <span class="nav-mega-sub">Все доступные подписки</span>
+      </a>
+      <a href="#" class="nav-mega-item">
+        <span class="nav-mega-title">О нас</span>
+        <span class="nav-mega-sub">Кто мы и как работаем</span>
+      </a>
+      <a href="#" class="nav-mega-item">
+        <span class="nav-mega-title">FAQ</span>
+        <span class="nav-mega-sub">Ответы на вопросы</span>
+      </a>
+      <a href="https://t.me/mchcore" target="_blank" class="nav-mega-item">
+        <span class="nav-mega-title">Контакты</span>
+        <span class="nav-mega-sub">Написать в Telegram</span>
+      </a>
+    </div>
+  </div>
+
   <!-- HEADER -->
   <header class="catalog-header">
+    <div class="live-counter">
+      <span class="live-dot"></span>
+      <span class="live-label">Активных подписок:</span>
+      <span class="live-number" id="liveCount">—</span>
+    </div>
     <p class="section-label">Каталог</p>
     <h1>Все подписки</h1>
     <p>Выберите нужный сервис и свяжитесь с нами для оформления</p>
@@ -34,7 +72,7 @@
   <main class="catalog-grid">
 
     <!-- SPOTIFY -->
-    <div class="service-card">
+    <div class="service-card" id="spotify">
       <div class="service-card-top">
         <div class="service-icon icon-spotify">♫</div>
         <div>
@@ -66,7 +104,7 @@
     </div>
 
     <!-- NETFLIX -->
-    <div class="service-card">
+    <div class="service-card" id="netflix">
       <div class="service-card-top">
         <div class="service-icon icon-netflix">N</div>
         <div>
@@ -94,7 +132,7 @@
     </div>
 
     <!-- CHATGPT -->
-    <div class="service-card">
+    <div class="service-card" id="chatgpt">
       <div class="service-card-top">
         <div class="service-icon icon-chatgpt">AI</div>
         <div>
@@ -126,7 +164,7 @@
     </div>
 
     <!-- CLAUDE -->
-    <div class="service-card">
+    <div class="service-card" id="claude">
       <div class="service-card-top">
         <div class="service-icon icon-claude">C</div>
         <div>
@@ -158,7 +196,7 @@
     </div>
 
     <!-- DEEPSEEK -->
-    <div class="service-card">
+    <div class="service-card" id="deepseek">
       <div class="service-card-top">
         <div class="service-icon icon-deepseek">DS</div>
         <div>
@@ -186,7 +224,7 @@
     </div>
 
     <!-- IVI -->
-    <div class="service-card">
+    <div class="service-card" id="ivi">
       <div class="service-card-top">
         <div class="service-icon icon-ivi">ivi</div>
         <div>
@@ -214,7 +252,7 @@
     </div>
 
     <!-- OKKO -->
-    <div class="service-card">
+    <div class="service-card" id="okko">
       <div class="service-card-top">
         <div class="service-icon icon-okko">OK</div>
         <div>
@@ -242,7 +280,7 @@
     </div>
 
     <!-- YOUTUBE PREMIUM -->
-    <div class="service-card">
+    <div class="service-card" id="youtube">
       <div class="service-card-top">
         <div class="service-icon icon-youtube">▶</div>
         <div>

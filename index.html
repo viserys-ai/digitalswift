@@ -14,7 +14,14 @@
 
   <!-- NAVIGATION -->
   <nav>
-    <a href="index.html" class="nav-logo">DigitalSwift</a>
+    <div class="nav-left">
+      <a href="index.html" class="nav-logo">DigitalSwift</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-label="Открыть меню">
+        <svg class="nav-toggle-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
     <div class="nav-actions">
       <a href="catalog.html" class="btn-primary" style="padding: 10px 24px; font-size: 0.9rem;">
         Каталог подписок →
@@ -22,8 +29,35 @@
     </div>
   </nav>
 
+  <!-- MEGA MENU -->
+  <div class="nav-mega" id="navMega">
+    <div class="nav-mega-inner">
+      <a href="index.html" class="nav-mega-item">
+        <span class="nav-mega-title">Главная</span>
+        <span class="nav-mega-sub">Вернуться на главную</span>
+      </a>
+      <a href="catalog.html" class="nav-mega-item">
+        <span class="nav-mega-title">Каталог</span>
+        <span class="nav-mega-sub">Все доступные подписки</span>
+      </a>
+      <a href="#" class="nav-mega-item">
+        <span class="nav-mega-title">О нас</span>
+        <span class="nav-mega-sub">Кто мы и как работаем</span>
+      </a>
+      <a href="#" class="nav-mega-item">
+        <span class="nav-mega-title">FAQ</span>
+        <span class="nav-mega-sub">Ответы на вопросы</span>
+      </a>
+      <a href="https://t.me/mchcore" target="_blank" class="nav-mega-item">
+        <span class="nav-mega-title">Контакты</span>
+        <span class="nav-mega-sub">Написать в Telegram</span>
+      </a>
+    </div>
+  </div>
+
   <!-- HERO -->
   <section class="hero">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
     <div class="hero-bg"></div>
     <div class="hero-grid"></div>
 
@@ -32,7 +66,7 @@
       Сервис цифровых подписок
     </div>
 
-    <h1>Весь цифровой<br />мир — доступно</h1>
+    <h1>Весь цифровой мир<br />У тебя в кармане</h1>
 
     <p class="hero-sub">
       Spotify, Netflix, ChatGPT, Claude и десятки других сервисов —
@@ -41,7 +75,7 @@
 
     <div class="hero-cta">
       <a href="catalog.html" class="btn-primary">
-        Смотреть каталог →
+        Попробовать сейчас →
       </a>
       <a href="https://t.me/mchcore" target="_blank" class="btn-secondary">
         💬 Написать в Telegram
@@ -50,20 +84,22 @@
 
     <div class="hero-brands">
       <span>Доступны:</span>
-      <div class="brand-chip">Spotify</div>
-      <div class="brand-chip">Netflix</div>
-      <div class="brand-chip">ChatGPT</div>
-      <div class="brand-chip">Claude</div>
-      <div class="brand-chip">DeepSeek</div>
-      <div class="brand-chip">ivi</div>
-      <div class="brand-chip">Okko</div>
-      <div class="brand-chip">YouTube Premium</div>
+      <a href="catalog.html#spotify" class="brand-chip">Spotify</a>
+      <a href="catalog.html#netflix" class="brand-chip">Netflix</a>
+      <a href="catalog.html#chatgpt" class="brand-chip">ChatGPT</a>
+      <a href="catalog.html#claude" class="brand-chip">Claude</a>
+      <a href="catalog.html#deepseek" class="brand-chip">DeepSeek</a>
+      <a href="catalog.html#ivi" class="brand-chip">ivi</a>
+      <a href="catalog.html#okko" class="brand-chip">Okko</a>
+      <a href="catalog.html#youtube" class="brand-chip">YouTube Premium</a>
     </div>
   </section>
 
+  <div class="zone-2">
+
   <!-- FEATURES -->
   <section class="features">
-    <p class="section-label">Почему выбирают нас</p>
+    <p class="section-label">Кто, если не мы?</p>
     <h2 class="section-title">Просто, быстро, надёжно</h2>
 
     <div class="features-grid">
@@ -85,12 +121,65 @@
     </div>
   </section>
 
+  <!-- HOW WE WORK -->
+  <section class="how-section">
+    <p class="section-label">Процесс</p>
+    <h2 class="section-title">Как мы работаем</h2>
+
+    <div class="how-layout">
+
+      <div class="how-steps how-steps-left">
+        <div class="how-step how-anim" data-from="left">
+          <span class="how-num">01</span>
+          <h3 class="how-title">Выбор</h3>
+          <p class="how-text">Выбираете нужный сервис и тариф из каталога подписок.</p>
+        </div>
+        <div class="how-step how-anim" data-from="left" style="transition-delay:0.15s">
+          <span class="how-num">02</span>
+          <h3 class="how-title">Оплата</h3>
+          <p class="how-text">Оформляете заказ и переводите оплату удобным способом.</p>
+        </div>
+      </div>
+
+      <div class="how-phone-wrap how-anim" data-from="up" style="transition-delay:0.1s">
+        <div class="how-phone">
+          <div class="how-phone-notch"></div>
+          <div class="how-phone-screen">
+            <span class="how-phone-logo">DigitalSwift</span>
+            <span class="how-phone-sub">Цифровые подписки</span>
+            <div class="how-phone-pills">
+              <span>Spotify</span>
+              <span>Netflix</span>
+              <span>Claude</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="how-steps how-steps-right">
+        <div class="how-step how-anim" data-from="right">
+          <span class="how-num">03</span>
+          <h3 class="how-title">Выдача</h3>
+          <p class="how-text">Получаете доступ к подписке в течение нескольких минут после оплаты.</p>
+        </div>
+        <div class="how-step how-anim" data-from="right" style="transition-delay:0.15s">
+          <span class="how-num">04</span>
+          <h3 class="how-title">Поддержка</h3>
+          <p class="how-text">Остаёмся на связи в Telegram и решаем любые вопросы сразу.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <!-- FOOTER -->
   <footer>
     <span class="logo">DigitalSwift</span>
     <p>Есть вопросы? <a href="https://t.me/mchcore" target="_blank">@mchcore в Telegram</a></p>
     <p style="font-size: 0.8rem; color: var(--text-muted);">© 2026 DigitalSwift. Все права защищены.</p>
   </footer>
+
+  </div><!-- /zone-2 -->
 
   <script src="js/main.js"></script>
 </body>
